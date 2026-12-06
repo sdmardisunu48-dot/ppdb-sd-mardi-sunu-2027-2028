@@ -1,1 +1,13 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+<title id="title">Logo sementara SD Mardi Sunu</title><desc id="desc">Buku terbuka, matahari, dan tunas dalam bentuk sederhana.</desc>
+<circle cx="120" cy="120" r="112" fill="#e2f7f4" stroke="#087f8c" stroke-width="8"/>
+<g fill="none" stroke="#087f8c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M120 91V54M120 54l-13 13M120 54l13 13"/>
+<path d="M47 111c26-12 50-8 73 8v66c-23-16-47-20-73-8z" fill="#fff"/>
+<path d="M193 111c-26-12-50-8-73 8v66c23-16 47-20 73-8z" fill="#fff"/>
+<path d="M120 119v66"/>
+<path d="M120 98c-20-19-39-11-37 4 2 12 21 16 37-4z" fill="#ffd166" stroke="#d99a21"/>
+<path d="M120 98c20-19 39-11 37 4-2 12-21 16-37-4z" fill="#ffd166" stroke="#d99a21"/>
+</g>
+<text x="120" y="216" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#075e68">MARDI SUNU</text>
+</svg>
